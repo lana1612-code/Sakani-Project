@@ -193,6 +193,9 @@
   .flex {
     display: flex;
   }
+  .hidden {
+    display: none;
+  }
   .table {
     display: table;
   }
@@ -211,6 +214,9 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .gap-8 {
     gap: calc(var(--spacing) * 8);
   }
@@ -225,6 +231,12 @@
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 2px;
   }
+  .border-\[\#E5E7EB\] {
+    border-color: #E5E7EB;
+  }
+  .border-\[E5E7EB\] {
+    border-color: E5E7EB;
+  }
   .border-btn-primary {
     border-color: var(--color-btn-primary);
   }
@@ -233,6 +245,12 @@
   }
   .p-2 {
     padding: calc(var(--spacing) * 2);
+  }
+  .p-2\.25 {
+    padding: calc(var(--spacing) * 2.25);
+  }
+  .p-\[9px\] {
+    padding: 9px;
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
@@ -289,6 +307,17 @@
   .outline {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
+  }
+  @media (width >= 64rem) {
+    .lg\:block {
+      display: block;
+    }
+    .lg\:hidden {
+      display: none;
+    }
+    .lg\:bg-\[\#EEF2FF\] {
+      background-color: #EEF2FF;
+    }
   }
 }
 @property --tw-border-style {

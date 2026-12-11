@@ -21,7 +21,7 @@
         <img src="./assets/imgs/logo.svg" alt="logo" class="bg-[#EEF2FF] rounded-xl p-2" />
         <p class="font-semibold text-2xl text-primary">Sakani</p>
       </a>
-      <nav>
+      <nav class="hidden lg:block">
       <ul class=" flex items-center gap-8 text-secondary font-medium text-base">
         <li class=" font-semibold text-btn-primary border-b-2  pb-1">
           <a href="#">Home</a>
@@ -37,7 +37,10 @@
         </li>
       </ul>
       </nav>
-      <a href="#" class="border border-btn-primary text-btn-primary px-6 py-2.25 rounded-xl text-base font-semibold">Log in</a>
+      <div class="flex items-center gap-2">
+        <a href="#" class="border border-btn-primary text-btn-primary px-6 py-2.25 rounded-xl text-base font-semibold">Log in</a>
+        <img src="./assets/imgs/list-img.svg" alt="list icon" class="lg:hidden border border-[#E5E7EB] rounded-xl p-2.25" />
+      </div>
     </div>
     </header>
   </body>
