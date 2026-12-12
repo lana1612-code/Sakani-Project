@@ -4,6 +4,7 @@
     --color-primary:#1E1B4B;
     --color-secondary: #4B5563;
     --color-btn-primary: #4F46E5;
+    --color-border-primary: #E5E7EB;
 
 
     /*** font ***/
@@ -12,4 +13,10 @@
 }
 @utility container{
     @apply mx-auto px-4;
+}
+@utility font-medium-sm{
+    @apply font-medium text-sm;
+}
+@utility font-normal-base{
+    @apply font-normal text-base;
 }

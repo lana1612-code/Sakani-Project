@@ -15,33 +15,129 @@
     <link href="./assets/css/output.css" rel="stylesheet" />
   </head>
   <body>
-    <header class=" container">
-      <div class="flex items-center justify-between py-3.5 px-6">
-      <a href="#" class="flex item-center gap-2">
-        <img src="./assets/imgs/logo.svg" alt="logo" class="bg-[#EEF2FF] rounded-xl p-2" />
-        <p class="font-semibold text-2xl text-primary">Sakani</p>
-      </a>
-      <nav class="hidden lg:block">
-      <ul class=" flex items-center gap-8 text-secondary font-medium text-base">
-        <li class=" font-semibold text-btn-primary border-b-2  pb-1">
-          <a href="#">Home</a>
-        </li>
-        <li>
-          <a href="#">Browse Housing</a>
-        </li>
-        <li>
-          <a href="#">Roommate Finder</a>
-        </li>
-        <li>
-          <a href="#">Post a Listing</a>
-        </li>
-      </ul>
-      </nav>
-      <div class="flex items-center gap-2">
-        <a href="#" class="border border-btn-primary text-btn-primary px-6 py-2.25 rounded-xl text-base font-semibold">Log in</a>
-        <img src="./assets/imgs/list-img.svg" alt="list icon" class="lg:hidden border border-[#E5E7EB] rounded-xl p-2.25" />
+    <header class="border-b border-border-primary">
+      <div class="container flex items-center justify-between py-3.5 px-6">
+        <a href="#" class="flex item-center gap-2">
+          <img
+            src="./assets/imgs/logo.svg"
+            alt="logo"
+            class="bg-[#EEF2FF] rounded-xl p-2"
+          />
+          <p class="font-semibold text-2xl text-primary">Sakani</p>
+        </a>
+        <nav class="hidden lg:block font-serif">
+          <ul
+            class="flex items-center gap-8 text-secondary font-medium text-base"
+          >
+            <li class="font-semibold text-btn-primary border-b-2 pb-1">
+              <a href="#">Home</a>
+            </li>
+            <li>
+              <a href="#">Browse Housing</a>
+            </li>
+            <li>
+              <a href="#">Roommate Finder</a>
+            </li>
+            <li>
+              <a href="#">Post a Listing</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="flex items-center gap-2 font-serif">
+          <a
+            href="#"
+            class="border border-btn-primary text-btn-primary px-6 py-2.25 rounded-xl text-base font-semibold"
+            >Log in</a
+          >
+          <img
+            src="./assets/imgs/list-img.svg"
+            alt="list icon"
+            class="lg:hidden border border-[#E5E7EB] rounded-xl p-2.25"
+          />
+        </div>
       </div>
-    </div>
     </header>
+    <main>
+      <section class="Hero bg-[#EEF2FF]">
+        <div class="container py-20 flex flex-col gap-8 items-center">
+          <div class="flex flex-col items-center gap-4 text-center">
+            <div
+              class="py-1 px-3 flex items-center gap-1 border border-[#C7D2FE] rounded-xl bg-white w-fit font-serif"
+            >
+              <img src="./assets/imgs/star.svg" alt="star icon" />
+              <p class="font-medium text-xs text-primary">
+                Built for An-Najah National University students in Nablus
+              </p>
+            </div>
+            <h1
+              class="hidden md:block font-bold lg:font-extrabold text-[40px] lg:text-[56px] text-primary w-150"
+            >
+              Find a student home that fits your budget and walk to class
+            </h1>
+            <h1 class="md:hidden font-extrabold text-[36px] text-primary w-100">
+              Find your student home near campus
+            </h1>
+            <p class="text-secondary text-lg font-normal w-150 font-serif">
+              Browse verified apartments and rooms separated into Male and
+              Female Housing, compare monthly prices in ILS, and match with
+              compatible roommates.
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-1 w-full md:grid-cols-2 lg:grid-cols-4 gap-1 bg-white rounded-2xl border-border-primary p-4 font-serif text-primary"
+          >
+            <div class="flex flex-col gap-1">
+              <label for="housingSection" class="font-medium-sm"
+                >Housing section</label
+              >
+              <select
+                name="housingSection"
+                id="housingSection"
+                class="border border-border-primary rounded-xl px-3 py-2.25 font-normal-base"
+              >
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="price" class="font-medium-sm"
+                >Max price (ILS/month)</label
+              >
+              <select
+                name="price"
+                id="price"
+                class="border border-border-primary rounded-xl px-3 py-2.25 font-normal-base"
+              >
+                <option value="500">Up to 500 ILS/mo</option>
+                <option value="1000">Up to 1000 ILS/mo</option>
+                <option value="1500">Up to 1500 ILS/mo</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="distance" class="font-medium-sm"
+                >Max distance from campus</label
+              >
+              <select
+                name="distance"
+                id="distance"
+                class="border border-border-primary rounded-xl px-3 py-2.25 font-normal-base"
+              >
+                <option value="10">Within 10 min walk</option>
+                <option value="20">Within 20 min walk</option>
+                <option value="30">Within 30 min walk</option>
+              </select>
+            </div>
+            <button
+              class="flex items-center gap-2 rounded-xl bg-btn-primary py-3 px-13 text-white font-semibold text-base"
+            >
+              <span
+                ><img src="./assets/imgs/search-icon.svg" alt="search icon"
+              /></span>
+              Find my home
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
